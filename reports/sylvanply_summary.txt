@@ -1,0 +1,18 @@
+🌐 WEBSITE QUALITY SUMMARY
+URL: https://sylvanply.com/
+================================================================================
+
+📊 COUNTS
+--------------------------------------------------------------------------------
+📝 Total Words (tokens): 1240
+📝 Unique Words: 80
+🔤 Misspelled Unique Words: 3
+🧠 Grammar Issues: 68
+🔗 Total Links Found: 65 (HTTP/HTTPS only counted in results)
+✅ Working Links: 63
+❌ Broken/Error Links: 0
+
+📁 Detailed files:
+ - reports\sylvanply_words.txt
+ - reports\sylvanply_grammar.txt
+ - reports\sylvanply_links.txt

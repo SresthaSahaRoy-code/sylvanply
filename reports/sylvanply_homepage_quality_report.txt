@@ -1,0 +1,50 @@
+🌐 WEBSITE QUALITY REPORT
+URL: https://sylvanply.com/
+====================================================================================================
+
+📊 SUMMARY
+----------------------------------------------------------------------------------------------------
+📝 Total Words Scanned: 198
+🔤 Misspelled Words: 2
+🧠 Grammar Issues: 1
+🔗 Total Links Checked: 0
+✅ Working Links: 0
+❌ Broken Links: 0
+
+
+🔤 SPELLING CHECK RESULTS
+----------------------------------------------------------------------------------------------------
+✅ The
+✅ This
+✅ a
+✅ address
+✅ at
+✅ be
+✅ can
+✅ com
+✅ down
+✅ have
+❌ https → Suggestion: http's
+✅ it
+✅ may
+✅ might
+✅ moved
+✅ new
+✅ or
+✅ permanently
+✅ reached
+✅ site
+❌ sylvanply → Suggestion: None
+✅ t
+✅ temporarily
+✅ to
+✅ web
+✅ webpage
+
+🧠 GRAMMAR CHECK RESULTS
+----------------------------------------------------------------------------------------------------
+❌ ...sylvanply.com/ might be temporarily down or it may have moved permanently to a new ... → Use a comma before ‘or’ if it connects two independent clauses (unless they are closely connected and short).
+
+🔗 LINK CHECK RESULTS
+----------------------------------------------------------------------------------------------------
+

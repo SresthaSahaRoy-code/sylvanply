@@ -1,0 +1,70 @@
+🧠 GRAMMAR SUGGESTIONS
+================================================================================
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ reach@sylvanply.com reach@sylvanply.com → Possible typo: you repeated a word. | Suggestion(s): reach@sylvanply.com
+❌ Home Home → Possible typo: you repeated a word. | Suggestion(s): Home
+❌ About Us About Us → This phrase is duplicated. You should probably use “About Us” only once. | Suggestion(s): About Us
+❌ Products Products → Possible typo: you repeated a word. | Suggestion(s): Products
+❌ Attributes Attributes → Possible typo: you repeated a word. | Suggestion(s): Attributes
+❌ Tools Tools → Possible typo: you repeated a word. | Suggestion(s): Tools
+❌ More More → Use only “More” (without ‘More’) when you use the comparative. | Suggestion(s): More
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Email Email Email Email → This phrase is duplicated. You should probably use “Email Email” only once. | Suggestion(s): Email Email
+❌ City City City City → This phrase is duplicated. You should probably use “City City” only once. | Suggestion(s): City City
+❌ Pin code Pin code → This phrase is duplicated. You should probably use “Pin code” only once. | Suggestion(s): Pin code
+❌ Pin code Pin code → This phrase is duplicated. You should probably use “Pin code” only once. | Suggestion(s): Pin code
+❌                                                                       → Possible typo: you repeated a whitespace | Suggestion(s):  
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌                                                                       → Possible typo: you repeated a whitespace | Suggestion(s):  
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Blockboard → Possible spelling mistake found. | Suggestion(s): Blackboard, Block board
+❌ Yes Yes → Consider adding a comma between these interjections. | Suggestion(s): Yes, Yes, Yes
+❌ No No → Consider adding a comma between these interjections. | Suggestion(s): No, No, No
+❌ What → Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.
+❌ What → Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.
+❌ What → Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ By → Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.
+❌ Sylvanply → Possible spelling mistake found. | Suggestion(s): Sylvan ply
+❌ sms → Possible spelling mistake found. | Suggestion(s): SMS, SAS, sums
+❌ Submit Submit → Possible typo: you repeated a word. | Suggestion(s): Submit
+❌ Your → Three successive sentences begin with the same word. Consider rewording the sentence or use a thesaurus to find a synonym.
